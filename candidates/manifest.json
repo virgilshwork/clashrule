@@ -1,6 +1,6 @@
 {
   "managed_by": "clashrule-reference-publisher-v1",
-  "publication_id": "fe58e68d1051afc3dd5de3355da0b95cf552f69a93db15181238dbfd5fbd1112",
+  "publication_id": "50ef209b8924321a400531cabbf0575f608a13319127cc205de971d83e672533",
   "ready_for_production": false,
   "ordered_fragments": [
     {
@@ -66,8 +66,8 @@
     {
       "path": "rules/ordered/00011-direct.list",
       "business": "direct",
-      "rules": 16,
-      "sha256": "c4602919672ef04110d1b0c21ae88a64b1453f7327a49736e4fca8260560d5e6"
+      "rules": 18,
+      "sha256": "a47c72c36f453533196a53c37b467058e5e6976f9b204f7fa1affdc9e94a3725"
     },
     {
       "path": "rules/ordered/00012-openai_anthropic.list",
@@ -390,8 +390,8 @@
     {
       "path": "rules/ordered/00065-direct.list",
       "business": "direct",
-      "rules": 649,
-      "sha256": "d71aa266bfce6eb7e3238743f176222b3adaf7e429c6f045f2211978dc6c658b"
+      "rules": 655,
+      "sha256": "8c500c7914ddc0d5b6dd0081225cac709916227ca8c1e239b047a4285322178b"
     },
     {
       "path": "rules/ordered/00066-openai_anthropic.list",
@@ -534,8 +534,8 @@
     {
       "path": "rules/ordered/00089-gaming_services.list",
       "business": "gaming_services",
-      "rules": 26,
-      "sha256": "c9c99cd386b6770dee79d409de7828a2b8010292afa0e5f3cf3d67226f90a8c5"
+      "rules": 25,
+      "sha256": "63f5184d2c80744a5925eb19d59191bfe304e394ecc5639cdf650567ed01487b"
     },
     {
       "path": "rules/ordered/00090-shared_services.list",
@@ -546,14 +546,14 @@
     {
       "path": "rules/ordered/00091-general_overseas.list",
       "business": "general_overseas",
-      "rules": 6288,
-      "sha256": "ed9fa0b14a3f1002de19560f88ae5a94168f40d9f60173b1cfcbc1bca14e024c"
+      "rules": 6292,
+      "sha256": "b97bc4437caa2a70a727b47b95761466925a09522c7eb00266ea0c6456fb419c"
     },
     {
       "path": "rules/ordered/00092-block.list",
       "business": "block",
-      "rules": 584,
-      "sha256": "a8a62149f82558bb043777db06d96fbccbeae0d0f50164209405fda70fed67e3"
+      "rules": 583,
+      "sha256": "9752b411e89a633a656ab481f0c53224760369022fdb60a60e3d00ef901f67d1"
     },
     {
       "path": "rules/ordered/00093-direct.list",
@@ -576,8 +576,8 @@
     {
       "path": "rules/ordered/00096-direct.list",
       "business": "direct",
-      "rules": 548,
-      "sha256": "94b547c97e2cf0386d4e133a3dbff761faa1a751f34e360d6ac26c907e86b8fc"
+      "rules": 550,
+      "sha256": "41239c44c408e535d5870c8419ce6c8c91420415701c9620c42df990ab59c042"
     },
     {
       "path": "rules/ordered/00097-telegram.list",
@@ -588,8 +588,8 @@
     {
       "path": "rules/ordered/00098-direct.list",
       "business": "direct",
-      "rules": 876,
-      "sha256": "217fcbca2d124deda4f2d8c105629313b528551c288f2023bf4cec6f5ce6b8e3"
+      "rules": 875,
+      "sha256": "80e35f743801790fe96f6fd0408d1062a9a5ee72166ab8d66c5715c367a8de13"
     },
     {
       "path": "rules/ordered/00099-general_overseas.list",
@@ -606,8 +606,8 @@
     {
       "path": "rules/ordered/00101-direct.list",
       "business": "direct",
-      "rules": 2485,
-      "sha256": "0b2011fc9a54a2b1f439feacf26c02d0de1211c4095659543715f9512eead5cf"
+      "rules": 2483,
+      "sha256": "9571b37b8d375cd97cc00bdb78430368eceaf4c580e402d2953ca53c102b757c"
     },
     {
       "path": "rules/ordered/00102-netflix.list",
@@ -794,12 +794,12 @@
     {
       "path": "business-plan.json",
       "bytes": 6602,
-      "sha256": "84d6f1ac109b3b5604b6c4f938f9af296c99df3e5afdc89ce56412e4ab03aba5"
+      "sha256": "b82ff7c04ef6e30dbef386b93a5ab6584c6fed8798272cd31a021e9c38352207"
     },
     {
       "path": "ini-validation.json",
       "bytes": 1658,
-      "sha256": "026737e6c3131fb4098d7805d7d740d8528b313efb84adc0ca5d6aabc8e01fcf"
+      "sha256": "56dbadf800d2d92c8f5bef6ff2ef1f1c3d031575de0e20134a79cd9995f24909"
     },
     {
       "path": "rules/abematv.list",
@@ -823,8 +823,8 @@
     },
     {
       "path": "rules/block.list",
-      "bytes": 45854,
-      "sha256": "411ab0bb7625318edbfd6c8a59803f854b638e2c63911c7eefa28a18db1b2afe"
+      "bytes": 45829,
+      "sha256": "59ac05a464655c9a21ad3a0d81159fbf9349e2640e4ffaeaa28ac82c38514d68"
     },
     {
       "path": "rules/cloud_sync.list",
@@ -838,8 +838,8 @@
     },
     {
       "path": "rules/direct.list",
-      "bytes": 351765,
-      "sha256": "0a4efa2dda0227230e4133eb0b9631f1355b4ce43306d3146a6314a56e901db2"
+      "bytes": 351967,
+      "sha256": "a0aea4c754947528668ad8ca5a0cea098a2ad19c3d41f44a8a0ff85e569608f9"
     },
     {
       "path": "rules/dmm.list",
@@ -853,13 +853,13 @@
     },
     {
       "path": "rules/gaming_services.list",
-      "bytes": 1203,
-      "sha256": "7e4eaf7c6493145edcbc704d8e8810ead2e8262dc3b7cba381647e9ba87c2aaf"
+      "bytes": 1173,
+      "sha256": "2a30c77103c968e4d36461c9edc205f1ecddea7549b35e396a4cd14ee2a3b91a"
     },
     {
       "path": "rules/general_overseas.list",
-      "bytes": 192609,
-      "sha256": "5cf9bfc4245c24ce46192ffb17706752878e92f78a2c615cf7579bc688ccd476"
+      "bytes": 192716,
+      "sha256": "45ebdf08895e7a5a0b5ede99d65c63cd816e75afd79741e308e746714ca57fbc"
     },
     {
       "path": "rules/github_bulk.list",
@@ -973,8 +973,8 @@
     },
     {
       "path": "rules/ordered/00011-direct.list",
-      "bytes": 492,
-      "sha256": "c4602919672ef04110d1b0c21ae88a64b1453f7327a49736e4fca8260560d5e6"
+      "bytes": 552,
+      "sha256": "a47c72c36f453533196a53c37b467058e5e6976f9b204f7fa1affdc9e94a3725"
     },
     {
       "path": "rules/ordered/00012-openai_anthropic.list",
@@ -1243,8 +1243,8 @@
     },
     {
       "path": "rules/ordered/00065-direct.list",
-      "bytes": 16872,
-      "sha256": "d71aa266bfce6eb7e3238743f176222b3adaf7e429c6f045f2211978dc6c658b"
+      "bytes": 17047,
+      "sha256": "8c500c7914ddc0d5b6dd0081225cac709916227ca8c1e239b047a4285322178b"
     },
     {
       "path": "rules/ordered/00066-openai_anthropic.list",
@@ -1363,8 +1363,8 @@
     },
     {
       "path": "rules/ordered/00089-gaming_services.list",
-      "bytes": 791,
-      "sha256": "c9c99cd386b6770dee79d409de7828a2b8010292afa0e5f3cf3d67226f90a8c5"
+      "bytes": 761,
+      "sha256": "63f5184d2c80744a5925eb19d59191bfe304e394ecc5639cdf650567ed01487b"
     },
     {
       "path": "rules/ordered/00090-shared_services.list",
@@ -1373,13 +1373,13 @@
     },
     {
       "path": "rules/ordered/00091-general_overseas.list",
-      "bytes": 170364,
-      "sha256": "ed9fa0b14a3f1002de19560f88ae5a94168f40d9f60173b1cfcbc1bca14e024c"
+      "bytes": 170471,
+      "sha256": "b97bc4437caa2a70a727b47b95761466925a09522c7eb00266ea0c6456fb419c"
     },
     {
       "path": "rules/ordered/00092-block.list",
-      "bytes": 15337,
-      "sha256": "a8a62149f82558bb043777db06d96fbccbeae0d0f50164209405fda70fed67e3"
+      "bytes": 15312,
+      "sha256": "9752b411e89a633a656ab481f0c53224760369022fdb60a60e3d00ef901f67d1"
     },
     {
       "path": "rules/ordered/00093-direct.list",
@@ -1398,8 +1398,8 @@
     },
     {
       "path": "rules/ordered/00096-direct.list",
-      "bytes": 21298,
-      "sha256": "94b547c97e2cf0386d4e133a3dbff761faa1a751f34e360d6ac26c907e86b8fc"
+      "bytes": 21372,
+      "sha256": "41239c44c408e535d5870c8419ce6c8c91420415701c9620c42df990ab59c042"
     },
     {
       "path": "rules/ordered/00097-telegram.list",
@@ -1408,8 +1408,8 @@
     },
     {
       "path": "rules/ordered/00098-direct.list",
-      "bytes": 34113,
-      "sha256": "217fcbca2d124deda4f2d8c105629313b528551c288f2023bf4cec6f5ce6b8e3"
+      "bytes": 34076,
+      "sha256": "80e35f743801790fe96f6fd0408d1062a9a5ee72166ab8d66c5715c367a8de13"
     },
     {
       "path": "rules/ordered/00099-general_overseas.list",
@@ -1423,8 +1423,8 @@
     },
     {
       "path": "rules/ordered/00101-direct.list",
-      "bytes": 87827,
-      "sha256": "0b2011fc9a54a2b1f439feacf26c02d0de1211c4095659543715f9512eead5cf"
+      "bytes": 87757,
+      "sha256": "9571b37b8d375cd97cc00bdb78430368eceaf4c580e402d2953ca53c102b757c"
     },
     {
       "path": "rules/ordered/00102-netflix.list",
@@ -1619,7 +1619,7 @@
     {
       "path": "virgil-candidate.ini",
       "bytes": 32184,
-      "sha256": "7a09bed131bcdfcb4847a510617852a32ab1bc63619601af9f517156d11aacbe"
+      "sha256": "a7aee0f00bb167c1c7991ba424818e2fe9861df437b0b9d45dd91f130c75446c"
     }
   ]
 }
