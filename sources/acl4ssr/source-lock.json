@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "repository": "https://github.com/ACL4SSR/ACL4SSR.git",
-  "commit": "a7bdd9c97c3c4a1d01a7259bba7c23c275794cc7",
+  "commit": "384af1b35d29df946013cf8912db1c3e40935ce5",
   "source_path": "/",
   "snapshot_subdir": "upstream",
-  "file_count": 584,
-  "total_bytes": 15187208,
+  "file_count": 586,
+  "total_bytes": 15279355,
   "files": [
     {
       "path": ".github/workflows/update.yml",
@@ -19,17 +19,17 @@
       "path": "Acl/backcn-banAD.acl",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "6df399b654742d04df51dbe26f0fd76de06cb343",
-      "bytes": 276677,
-      "sha256": "eab762b74d6893d4975708f9fedb178419f3bbf2d4adb127b1155e934df5539e"
+      "git_oid": "d2f943ec97342d75182447442e32220502f9717d",
+      "bytes": 276658,
+      "sha256": "a1a1aa937dae087f7abe5708d872a18d4445fae4c91d5daca52b6fb0b228042a"
     },
     {
       "path": "Acl/banAD.acl",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "2a2008f5583b7bf82bbb42d76137af050c8307b0",
-      "bytes": 181581,
-      "sha256": "d222a4be2783693118f2a1c162b24238e20e953c0500351b8074686a2b786956"
+      "git_oid": "a9b3b0aeadd0dc87851d2078be411166f0745b16",
+      "bytes": 181562,
+      "sha256": "9ad36aa9e72b3b1ce9527defd7951efb3f20f8b87a866c80e9b5d15f5021caf8"
     },
     {
       "path": "Acl/china_ip_list.txt",
@@ -43,9 +43,9 @@
       "path": "Acl/easylist-banAD.acl",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "8cd88a59e2609ccff93d9863170d9a7ff744f6c8",
-      "bytes": 2743034,
-      "sha256": "70f5e065b2699cfac60310ff277b6bceb283d7ff4754ac504aee9109389c1987"
+      "git_oid": "2d5a555a8cc639aa5cba16784167824fa8ff0907",
+      "bytes": 2760008,
+      "sha256": "810942dc264a3ad355405e14c60f20c325c036bc90b97bf5a2bdc27a9d8f4a35"
     },
     {
       "path": "Acl/fullgfwlist.acl",
@@ -59,17 +59,17 @@
       "path": "Acl/gfwlist-banAD.acl",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "6c3c73c0901ac2e1a259c7718a32aa3ca70ced46",
-      "bytes": 162913,
-      "sha256": "bdd60011c837a7007cf4ef2e07b9125f50ef1cbf74fd2fbc2f8721a2f9aca57e"
+      "git_oid": "71107dbcdfa084ac80440cfba31754470bbe8d38",
+      "bytes": 162894,
+      "sha256": "1bcded1327db056ceedf6bc44578f494a954700fd1ef083cfb72c7f4682b68cb"
     },
     {
       "path": "Acl/gfwlist-user.rule",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "e493477accd14f614cffcd18f23dcc229857c68d",
-      "bytes": 177151,
-      "sha256": "4bee98170b8b5ef6785cea33e692ad0c66ccd412932ae93d782952d92ec21628"
+      "git_oid": "42678d5e1996c8a145a416614700e664fc157680",
+      "bytes": 177132,
+      "sha256": "b4f0bd1f2685b1c051398506f014797848e9999cd2355428695ffadc6f1787e4"
     },
     {
       "path": "Acl/nobanAD.acl",
@@ -83,9 +83,9 @@
       "path": "Acl/onlybanAD.acl",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "1385b2625542524245727a3767c8a6fa1fb388eb",
-      "bytes": 45847,
-      "sha256": "decadb04284f1d6d3706ef30b8b428f95102b8e2e426c05ef492bb8c7af7c638"
+      "git_oid": "52b35cc9037e7a2a4e3de5bad48ed6e2b34cae51",
+      "bytes": 45828,
+      "sha256": "ca93b028d872e95c2e88cde2bb8e994a2c66be380e9bf42529d9a297d1e28b2a"
     },
     {
       "path": "Clash/Apple.list",
@@ -99,33 +99,33 @@
       "path": "Clash/BanAD.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "18cd66c69e470cc3c6e4a2f4d47d04a55e5ff278",
-      "bytes": 15618,
-      "sha256": "110117815a28fba39adcd32da1c6cf2c8b61b4a8e910ef5afdf965647bdc72a9"
+      "git_oid": "01ef2a46db953e446f7f7dbdc03fd841eb8dba6e",
+      "bytes": 15593,
+      "sha256": "8e9ac673d8f8d51a52595127f7c80ef65c288c372b0df363f0b62812990ab979"
     },
     {
       "path": "Clash/BanEasyList.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "9c5305e789c7e67736e6181223d2dd091b8e5077",
-      "bytes": 1432705,
-      "sha256": "4e4f703187c7b1e5492cb52f2062891d245f2d92a64ea8c7e3bb69f1623ab27f"
+      "git_oid": "d57e4138009f8626dce554330af0814567670423",
+      "bytes": 1451369,
+      "sha256": "797f62e93a15dfe7d15ff9bbd458c3c0f135ffa865e1ec72abff5de64fac9d99"
     },
     {
       "path": "Clash/BanEasyListChina.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "34ca64319f724a36c9fa24645527e695bcbd09ee",
-      "bytes": 158060,
-      "sha256": "7c9845bdf4f52f86056ae4519505f7c2a5567fea64655ba29db702766f545d18"
+      "git_oid": "198822ecbc54a5a84afdf14f46c7c892af3b96fa",
+      "bytes": 159996,
+      "sha256": "bbfa49ad67abad9a93d562a5fcf6923529bb6e61b496f803f56e5dbdd1c12534"
     },
     {
       "path": "Clash/BanEasyPrivacy.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "4548f449c6a23ac3e6447ad33285b4062a3dedfe",
-      "bytes": 1459452,
-      "sha256": "0115beccadc4fd26280d675ebbc62ab727f85f6fd4b402928a5e74a46a58e896"
+      "git_oid": "8b50d71e1bd9e3522434f03ee2de9a906d57a806",
+      "bytes": 1460078,
+      "sha256": "1ec1deb4a1002d5e39b9ac67b6bd07250ce5aaa66b30b341eb04ae15e95efa49"
     },
     {
       "path": "Clash/BanProgramAD.list",
@@ -144,6 +144,14 @@
       "sha256": "b847948e128a0fc882e602c576f87334f7ebd67bbf4e6e3d25e93e28a5b1aeba"
     },
     {
+      "path": "Clash/ChinaAPP.list",
+      "mode": "100644",
+      "type": "blob",
+      "git_oid": "ccb56366e99a768f3aeee56623f04acdd9d4f196",
+      "bytes": 11047,
+      "sha256": "228742985d74d78c7d1c6177d5b8df9be0872aa6b5aa3a2d13dcd51fe336fc26"
+    },
+    {
       "path": "Clash/ChinaCompanyIp.list",
       "mode": "100644",
       "type": "blob",
@@ -155,9 +163,9 @@
       "path": "Clash/ChinaDomain.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "27b09d006156d983fcdb4494b9f56e46f7db6928",
-      "bytes": 17251,
-      "sha256": "362edd1f605742b360eaf138f151d7eea96cc17f20ef12da73acbfb80c350e08"
+      "git_oid": "96acf6ff589080dbba161723cd4e0ae5282c101e",
+      "bytes": 17486,
+      "sha256": "92f90e75ffc64dd2996552593a66e0d46a841ee0ff50c0efecbfc9d7cd6e2ed4"
     },
     {
       "path": "Clash/ChinaIp.list",
@@ -171,9 +179,9 @@
       "path": "Clash/ChinaIpV6.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "e63d42b734a85f413b479114183e459f12952ad6",
-      "bytes": 65894,
-      "sha256": "4722ae09b4bd0617553890a3cc95872e718e90ae56b004e075971a3c998955ef"
+      "git_oid": "68633dc2d3a8830bf56b6c130c81194dad76221d",
+      "bytes": 65861,
+      "sha256": "db9338c9a785edc7ccc98e3997dc9aea95cc7e0815647ac67700f3d0da116d00"
     },
     {
       "path": "Clash/ChinaMedia.list",
@@ -195,9 +203,9 @@
       "path": "Clash/GeneralClashConfig.yml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "52a9043d5e7abece45ff28601959405d26315621",
-      "bytes": 22269,
-      "sha256": "decadc6c5214db3a2e7ceda27e0691c51fe12d4999b72e5eab5ec42592b3a0f4"
+      "git_oid": "64a66e62649204a1176466a7a460ca6252b48d45",
+      "bytes": 22466,
+      "sha256": "ec9d9e736fc037385ad25e9176d55d8ffb98ccdac6d2142c383bf13ebec5453a"
     },
     {
       "path": "Clash/GoogleCN.list",
@@ -251,33 +259,33 @@
       "path": "Clash/Providers/BanAD.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "be94851716bc1e59d969a881446dd0f02ec84457",
-      "bytes": 17999,
-      "sha256": "e3c2e3520a5f715b872bf6d381e771e1cb092c64f90bc5caba7d1938998f432d"
+      "git_oid": "20e681dde9577bd4a08c9d2f3efb7f6acc1ef255",
+      "bytes": 17970,
+      "sha256": "7fc32367e73ad2a5623b831ffc71b82bc42fff59d446789fb3124630c244d836"
     },
     {
       "path": "Clash/Providers/BanEasyList.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "c6cae9cc009f19169fbd392dfadeb2f9a3e1eaea",
-      "bytes": 1606888,
-      "sha256": "254476c509d454fe64fdf44d23b782cd054a06762ee48e203f6a25ba0ce54752"
+      "git_oid": "993685907a7ce2d6b69a74fbc731cc84f7628cfa",
+      "bytes": 1628040,
+      "sha256": "08ea5fe46e7398a222733552ef992d3e0b5dab3d3aecf0ffeed2407a59f124e3"
     },
     {
       "path": "Clash/Providers/BanEasyListChina.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "1688b00bd3d31180fed01e0d385bf2f6f0ab2af9",
-      "bytes": 180115,
-      "sha256": "35d5f30b3fa2c7e8e4874cce50828f07522d17a984f7097b417a989f9381ada5"
+      "git_oid": "2f1999ad8f0d98220884f1db6767740544c9892d",
+      "bytes": 182319,
+      "sha256": "dcf8404c278730921a3089dc147b7bcbcde3ae2a172ce3d164affbf24b6b7aab"
     },
     {
       "path": "Clash/Providers/BanEasyPrivacy.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "f18f2ff6f737c9de72dc641d7b2bfe9d84f85a5b",
-      "bytes": 1620799,
-      "sha256": "77cfdcb74658aae7c2a7d70b91dd8793a83b9d3a94f3644e0dcdcd9d7129ab3b"
+      "git_oid": "20ea1d7ee156f3a4cc42914119803bdebeb056e2",
+      "bytes": 1621501,
+      "sha256": "c2be4a5fef446b610c251e67de972b635c7246ec83b2442ee89f9f4d99241d12"
     },
     {
       "path": "Clash/Providers/BanProgramAD.yaml",
@@ -286,6 +294,14 @@
       "git_oid": "19759bbb24cb0004347274150ad43ac19009e33b",
       "bytes": 36830,
       "sha256": "1f6f51f1206d31999804e9da1b715a586cd8c188fa3ee1dd173c77df13dab76d"
+    },
+    {
+      "path": "Clash/Providers/ChinaAPP.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "git_oid": "6388f797fa515b74bdd676ee34cf0a67423d7567",
+      "bytes": 17638,
+      "sha256": "a57fc4c1e458455206e05d377819ae1543a07fa21f14f483556af39dd90252b2"
     },
     {
       "path": "Clash/Providers/ChinaCompanyIp.yaml",
@@ -299,9 +315,9 @@
       "path": "Clash/Providers/ChinaDomain.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "1a5eee5d8024223bc983a9198b485c2b35498bde",
-      "bytes": 19899,
-      "sha256": "1c37f48790d6ff3427aa5176e06607ceab51cb8dd740c9ac8ca8d01039180260"
+      "git_oid": "2628edf8c3d665b1ee4492b4fcca69eff988c89f",
+      "bytes": 20166,
+      "sha256": "d95eadc4d8ecd81e79128740e574bafd43b24df3783bd08e36d3d5e4ee100f80"
     },
     {
       "path": "Clash/Providers/ChinaIp.yaml",
@@ -315,9 +331,9 @@
       "path": "Clash/Providers/ChinaIpV6.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "8103652934dfe51db42428cc4a238dfc4c502ef8",
-      "bytes": 72823,
-      "sha256": "1932266bad1edb75b5be7180e2e1abc30c9265a346b1a3d02f91c40b65158918"
+      "git_oid": "9369ee2706a5310263d18f3d62daa1409f6e3471",
+      "bytes": 72786,
+      "sha256": "359126e0f2e655a246b67434efc3109c3022df7ce4a7d623beacc4bb63e24d30"
     },
     {
       "path": "Clash/Providers/ChinaMedia.yaml",
@@ -363,17 +379,17 @@
       "path": "Clash/Providers/ProxyLite.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "329c27f8ce9d3b904c8b87d868f54ce457a3da7c",
-      "bytes": 16735,
-      "sha256": "64dcc06818d3fdae4cbb1660a28c2a4d23b8a46ee57cb90e51eca4f88a60d040"
+      "git_oid": "7c533383fe8113362a9e74b70382a5a11c387d4b",
+      "bytes": 16701,
+      "sha256": "af805ac0cd4f8022b8b73c1a7d59c8e94ab99c2db0b8af5a3278ab060c3216d5"
     },
     {
       "path": "Clash/Providers/ProxyMedia.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "09e6df9c1ea7a0256ec28304d1c89dc1848b9dfb",
-      "bytes": 11013,
-      "sha256": "c87a51eb05151e250864730fb3c9cd7cfbf04def9e8a04e9107afdc1fc9d57ae"
+      "git_oid": "6003f70c58941729af91d9497dcba491c47cbc3d",
+      "bytes": 11048,
+      "sha256": "c1451c4a194a1aee4df0d1d2e75738f6fd4db82c366c8c930abebdc02194287a"
     },
     {
       "path": "Clash/Providers/Ruleset/AI.yaml",
@@ -395,9 +411,9 @@
       "path": "Clash/Providers/Ruleset/AccelerateDirectSites.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "2a8cd3c06167ed78f512e5944d9d9c44319c9e66",
-      "bytes": 7313,
-      "sha256": "f2df0da5018f0af020fbd3c3ebfc9a4baa1443fe87b54a62efa1aeef9f3c244a"
+      "git_oid": "8230c242c5eed3c62c8d42ec7961d9fdfc4922f2",
+      "bytes": 7513,
+      "sha256": "18d1f6db7fa91c9e9e20682bdd0f7ee0b6149f901467957c94e7dc8b7b92b22a"
     },
     {
       "path": "Clash/Providers/Ruleset/Adobe.yaml",
@@ -427,9 +443,9 @@
       "path": "Clash/Providers/Ruleset/AmazonIp.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "4c328d58ce77700e7767c24d26c569b8e0fd0450",
-      "bytes": 37207,
-      "sha256": "ed8178b4dd2e31e6a876dd5323d77b0216af42bc58875afa7c20652c051b8a4f"
+      "git_oid": "2defb5dcfecb9d940894a519e7b6c6f1a83d5f1f",
+      "bytes": 37275,
+      "sha256": "e4039fdd738887dc7b88ff637297f404865fcf1654c5a3c0950ba88cfbeb110c"
     },
     {
       "path": "Clash/Providers/Ruleset/Apple.yaml",
@@ -1155,9 +1171,9 @@
       "path": "Clash/Providers/Ruleset/SoundCloud.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "29d4ec513d960496338b8fa2cea77b0323e726ae",
-      "bytes": 139,
-      "sha256": "e632357a0e15eef514d89fdcd6a5d9ec95f2fe8e6316335024999dbc30502118"
+      "git_oid": "36d6f4be47f8821bd09362d9559231b8ad5035f2",
+      "bytes": 174,
+      "sha256": "d71ca7b96f16f8be5d23afc663bca1794a168b08732a13e6389adef23153d7d0"
     },
     {
       "path": "Clash/Providers/Ruleset/Spark.yaml",
@@ -1179,9 +1195,9 @@
       "path": "Clash/Providers/Ruleset/Steam.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "6b36136f9f874752ceef6df937c1dcb01375360c",
-      "bytes": 692,
-      "sha256": "51c4fe5d28ec3afc683ebd9b9f8c813e354a08aebe110ecae221d724115ad8ed"
+      "git_oid": "b50aa5f04e7a2f0903a5ae9f336eb34606ac1037",
+      "bytes": 658,
+      "sha256": "64f4b22ec4ec75b763f7efa46b97e9090a8f646e027bb507a14e7240631a0ca5"
     },
     {
       "path": "Clash/Providers/Ruleset/SteamCN.yaml",
@@ -1251,9 +1267,9 @@
       "path": "Clash/Providers/Ruleset/Tencent.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "d83813ae35b7159ec1eacabad096945baaa960b3",
-      "bytes": 610,
-      "sha256": "f344b2ff110b7533ca87ae9ffa6549231918263b6600482c3436306c85a8524a"
+      "git_oid": "86ed9a94bddbbefde39a30ec2d30ba0e3e3bdc9b",
+      "bytes": 643,
+      "sha256": "9fb24d9dabfc975003c4fc2e5189754e72452050d4b387db0a92a4e6e53ad264"
     },
     {
       "path": "Clash/Providers/Ruleset/TencentLolm.yaml",
@@ -1427,25 +1443,25 @@
       "path": "Clash/ProxyGFWlist.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "2e7e03878fe0b3a3089326b51dc33ba219ea6600",
-      "bytes": 202212,
-      "sha256": "537c8625e970894c5ac7420db820633817b17f493851c32af08274a7b247d5c4"
+      "git_oid": "e452671c71d4ca65c4603724d5aeec5668daaba7",
+      "bytes": 202289,
+      "sha256": "c54881610a8c4c6d83289688514de097726ed1239afd652ff813bb85efa65560"
     },
     {
       "path": "Clash/ProxyLite.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "4aef8a38c6138cc5332df70e4996f1f932afafc4",
-      "bytes": 14650,
-      "sha256": "f3e956ddaefaa9a69d0ab7e165bc29453c5537772406326e87aa61c8cbdbc4d2"
+      "git_oid": "d736cb7fa25c74b5ce991e7f13568edd5165c4ac",
+      "bytes": 14620,
+      "sha256": "c6cae97cb379046ec54469583c1815c2ec1abd0f79974f1ecb197019bddb0105"
     },
     {
       "path": "Clash/ProxyMedia.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "cf7548de91e291f9736f674800a1cd24c177b9b4",
-      "bytes": 9670,
-      "sha256": "5b6c7a07457e8a9cffd7a7a9865abfef72920b70a9ca987009710a44ccc98781"
+      "git_oid": "90d56b623c8fb69ed9a9a8e2b0852435cea22632",
+      "bytes": 9701,
+      "sha256": "9e09ef9064889a50894cbcef6a5adcc105dbec99b784b13e2f7501e6c0e18ec2"
     },
     {
       "path": "Clash/Ruleset/360.list",
@@ -1499,9 +1515,9 @@
       "path": "Clash/Ruleset/AccelerateDirectSites.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "c8384702b43f2e82713028b12b1e5c8251dadc2e",
-      "bytes": 6320,
-      "sha256": "0bdca104dbc89e3eb953779c9e25a4afa9948e68990fc3be9c21b06961b0ad42"
+      "git_oid": "f5c8c2bc8013c0ca35ac9343e6a9b14d3b4a9ca4",
+      "bytes": 6496,
+      "sha256": "4d095fef91e0b5686e1f9b183dee9957c72a39481023f7cf0c3a116272167f1f"
     },
     {
       "path": "Clash/Ruleset/Adobe.list",
@@ -1539,9 +1555,9 @@
       "path": "Clash/Ruleset/AmazonIp.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "25d14b3962c5480b269ec821a42551083e970536",
-      "bytes": 59996,
-      "sha256": "481310a382ccfdde7a46443a6162be5f94c6d8fcfb0be3d65c35933811a9fc1a"
+      "git_oid": "835388c3c12e9eafa3b7be2528336568fcca2edb",
+      "bytes": 60103,
+      "sha256": "7449e60310d7bbe3835a9afb0da55e6e08ba37de7aad9ec232e721f568e22e0d"
     },
     {
       "path": "Clash/Ruleset/Apple.list",
@@ -2443,9 +2459,9 @@
       "path": "Clash/Ruleset/SoundCloud.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "3a94abaae92e779975fdb20cd11409522a9dfb1d",
-      "bytes": 114,
-      "sha256": "04663a96ec4d4dc5a195dc97f2704b50e18bfe8c4468a35253c9b319c77df201"
+      "git_oid": "26cf9a03eb639684297a26383078398938b42c41",
+      "bytes": 145,
+      "sha256": "ec62192e18fedf38924426c933b5ecd662f6788cc41999c30d5b7944bf9938be"
     },
     {
       "path": "Clash/Ruleset/Spark.list",
@@ -2467,17 +2483,17 @@
       "path": "Clash/Ruleset/Steam.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "9fbf80c5586b44beec26594ef9fc595ba6e08636",
-      "bytes": 607,
-      "sha256": "0abad0ae490ec9b7bf0cf880f83c5229949b14cc5df448c00a0516225a16b011"
+      "git_oid": "00ccc1eddcd7d0c3229de26bd691923daecc9e41",
+      "bytes": 577,
+      "sha256": "da20bcf2b9b83a3595b8b1bf8312923dd6163dcabdf5dabfde758a26b27bf3c0"
     },
     {
       "path": "Clash/Ruleset/SteamCN.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "1b62fadd9b442d34cea8a7f2e6945d9ed5b9351a",
-      "bytes": 497,
-      "sha256": "bf135f78199fbadcb663a047d70eb59ec81bead3a04cfe050036e2921c2ea607"
+      "git_oid": "2e5a7b7f0f445789bd26a36c93dd2106aba0b6d0",
+      "bytes": 527,
+      "sha256": "2581f7b3dfeb9af09ecc42b86755771a986a48f1a56b193c7839509428d03165"
     },
     {
       "path": "Clash/Ruleset/SteamRegionCheck.list",
@@ -2539,9 +2555,9 @@
       "path": "Clash/Ruleset/Tencent.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "b319a5669aaced8c17b0183a57c5529e53b02db4",
-      "bytes": 521,
-      "sha256": "3f3db4c90388b3c4fbb3fe572471cc0c2191dffc986affa7d8af6ec21dfcdf21"
+      "git_oid": "03425382648bdc3f06de4811a2ddaa1d797166b0",
+      "bytes": 550,
+      "sha256": "25efb9f73710cefdd5ce28e00e47136489b54e18508ace9af4b10fe9083ba0b8"
     },
     {
       "path": "Clash/Ruleset/TencentLolm.list",
