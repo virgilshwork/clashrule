@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "repository": "https://github.com/ACL4SSR/ACL4SSR.git",
-  "commit": "384af1b35d29df946013cf8912db1c3e40935ce5",
+  "commit": "079be51298965266e62a319d2f5770622314fc10",
   "source_path": "/",
   "snapshot_subdir": "upstream",
   "file_count": 586,
-  "total_bytes": 15279355,
+  "total_bytes": 15337613,
   "files": [
     {
       "path": ".github/workflows/update.yml",
@@ -51,9 +51,9 @@
       "path": "Acl/fullgfwlist.acl",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "85f1134eb42711c38518688de69bcbbec56dbd39",
-      "bytes": 90774,
-      "sha256": "34818d2a0aa2716aba2daca3118a3e1ea15d9d50d046d5f93a3c4f141439a86b"
+      "git_oid": "e82e3e28d791b3459169f9f934366560d65550db",
+      "bytes": 90830,
+      "sha256": "6ffac3d174b276fafb513df4c24f57f05692d9cac4a59e94cada609eb16ff90f"
     },
     {
       "path": "Acl/gfwlist-banAD.acl",
@@ -371,9 +371,9 @@
       "path": "Clash/Providers/ProxyGFWlist.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "ba0bfe9248261e270512b6e43be1dbe6ca58f880",
-      "bytes": 138796,
-      "sha256": "2e2943b0f17c68ebaca20b7388e7d1deb2f4c31cf3cac4c2622010aab4c15df6"
+      "git_oid": "cc4bdc8b698e03fff0d7d0ae5dd6f507ad94f2fa",
+      "bytes": 138885,
+      "sha256": "740f0cd829c597ce59dfd930d80d4d19be85d7a2eb1e949e04fba8844201bf64"
     },
     {
       "path": "Clash/Providers/ProxyLite.yaml",
@@ -2379,9 +2379,9 @@
       "path": "Clash/Ruleset/ProxyGFWlist.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "610a5f3733a04f4fd5e59cd2ee4fcc498e200144",
-      "bytes": 121175,
-      "sha256": "b642ad56bf417dd51b559baa9c17111a15b081197f350f94dbf535b95c7e7aef"
+      "git_oid": "a79954c25275a295c4aee3feb73efb70b1daff44",
+      "bytes": 121252,
+      "sha256": "5800ec22e6fb6b8faf2e731d6d962d83138ac726068f90a7a118c1676706d069"
     },
     {
       "path": "Clash/Ruleset/PublicDirectCDN.list",
@@ -3075,9 +3075,9 @@
       "path": "Clash/mrs/AccelerateDirectSites_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "8da12a8d0cac25efdf6733620dd5ada77b440e5d",
-      "bytes": 1793,
-      "sha256": "5a0ae50fdc61425ea0cd88f2e57d9548a2ed722b2e9e37dd1c02ed835497f200"
+      "git_oid": "496e4b700245fad1206bc5b631211b1b5f9f9256",
+      "bytes": 1853,
+      "sha256": "aafe73cb71b17da86addff99c27302acdf2400671be392b64fa6d3366f697baa"
     },
     {
       "path": "Clash/mrs/Adobe_domain.mrs",
@@ -3107,9 +3107,9 @@
       "path": "Clash/mrs/AmazonIp_ip.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "5129c08560fa437f9d4359cad5838625b5cdffd7",
-      "bytes": 5880,
-      "sha256": "1f9bd3a7d9c85a2525ef39c4cb2dd0c57c021d651f638f26ca5d14996a56745a"
+      "git_oid": "639e04f1146aff4c0672cd747eeb9311e9e4549f",
+      "bytes": 5893,
+      "sha256": "08115c5d8330b8f9929666933d88065596081193183c1c61044d9668369460e6"
     },
     {
       "path": "Clash/mrs/Amazon_domain.mrs",
@@ -3195,17 +3195,17 @@
       "path": "Clash/mrs/BanAD_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "4700b77a1757650507438c091c373a2c3d59ef39",
+      "git_oid": "9f0b1f7e0933a605d39ed343b88d29972e9f8374",
       "bytes": 4695,
-      "sha256": "e437ad4a371dc0a87d38bc30a4e939f8cfe6deb5c3e3269fff0011fdcdda8003"
+      "sha256": "5cdc6f0311cf92fa5b45a1900934aa0885f768a4a7d642487f997b0c35a72ed8"
     },
     {
       "path": "Clash/mrs/BanEasyListChina_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "21d221d397ad6b0903ed0c2d686376d668684a08",
-      "bytes": 43515,
-      "sha256": "654b70413eb6df3ac432397449043b25a1ed83e5bcd554b1ab374e64a44e86cc"
+      "git_oid": "39ba5959e1cd54c65d09a1a367afc28eb1a38361",
+      "bytes": 44072,
+      "sha256": "c3a025c93cf802a540c7d661ac99a17610e0d5985580a98eb369e8234c184c31"
     },
     {
       "path": "Clash/mrs/BanEasyListChina_ip.mrs",
@@ -3219,9 +3219,9 @@
       "path": "Clash/mrs/BanEasyList_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "cf49e25baa801b0d5c8cce76e1e6e8d204689bab",
-      "bytes": 364717,
-      "sha256": "973b67e882bbef6570aa8a20a584239bd2cbbe795fe1a7f1d75784fbb5610dbc"
+      "git_oid": "5425e22d6f3f7856f7b2208ca8783e3b8f6f0e3b",
+      "bytes": 422014,
+      "sha256": "025eb3a9c2f39a778af84866ac1ac58355f4c2ba687559bea966cc897ff7497f"
     },
     {
       "path": "Clash/mrs/BanEasyList_ip.mrs",
@@ -3235,9 +3235,9 @@
       "path": "Clash/mrs/BanEasyPrivacy_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "0ddf30e6de9572fa39747068d6b1514190d6104b",
-      "bytes": 397795,
-      "sha256": "9237049b9a11bdb5aeb8cc08fc689a97ac50a9506eedb9ba4508430ba113b907"
+      "git_oid": "b1ebaf55b11c3595fbf9ba1e7027a1dd1d3ea022",
+      "bytes": 397892,
+      "sha256": "de27d0e257e83d8fe51d4b21d3083a65e3914b05b4f2d671cbc534d0ddb65e5c"
     },
     {
       "path": "Clash/mrs/BanEasyPrivacy_ip.mrs",
@@ -3355,9 +3355,9 @@
       "path": "Clash/mrs/ChinaDomain_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "2c028f8ea210b7adc6a15552fa3a4e2a525e7108",
-      "bytes": 4587,
-      "sha256": "59505bccee3ed50ee20976c0949494a603da66652024eda5710e00ecfec33cde"
+      "git_oid": "a07e1596a8b8de6def20a3f4ad35a7d152f7304b",
+      "bytes": 4653,
+      "sha256": "abb772522062c0a450f86429ed4ab03dbc0de86c0f0803776be2c82ed0dffe33"
     },
     {
       "path": "Clash/mrs/ChinaDomain_ip.mrs",
@@ -3371,9 +3371,9 @@
       "path": "Clash/mrs/ChinaIpV6_ip.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "e387b8eba9a15791a283a584ae4a8e10b475e07f",
-      "bytes": 7907,
-      "sha256": "7049609161ba55079d28d091b5dc2f25e8a0a5aedabc283dae322555c97f0eb1"
+      "git_oid": "f43c92a6a0272b380dad01431a123a4ea79ca71c",
+      "bytes": 7856,
+      "sha256": "2d261b4ee42ac7732fb3f84433496243d928dd0e93156f800d35017b27d1a178"
     },
     {
       "path": "Clash/mrs/ChinaMedia_domain.mrs",
@@ -4179,17 +4179,17 @@
       "path": "Clash/mrs/ProxyGFWlist_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "c6753598f41deb3d296aa7982c3dc3dd2aad8cb1",
-      "bytes": 34703,
-      "sha256": "27e4338a699e965dc7dd8e7e353e3cf13d3533e9febb9a08666df88672bd22ab"
+      "git_oid": "f0a391fc704ffddc56ead5ce806e1f58e2b2df35",
+      "bytes": 34643,
+      "sha256": "8f29204fde885d0f7be67e5d03541ecf05c003dbbac5e16898c4db4c996cb830"
     },
     {
       "path": "Clash/mrs/ProxyLite_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "1e6e5c1bf5354801dad2055adcd01297aa9cfad7",
-      "bytes": 3626,
-      "sha256": "7e2ed2b3a097e62efe09dd7392a301da40dfb6e24af9013efef766191f254c52"
+      "git_oid": "3b7a3bef6cabc670fa11fad025e8bff6dd2a9663",
+      "bytes": 3613,
+      "sha256": "08df70cc77b72936c4753f222155ee5359e3729ee2831633ab19f856464cda7a"
     },
     {
       "path": "Clash/mrs/ProxyLite_ip.mrs",
@@ -4203,9 +4203,9 @@
       "path": "Clash/mrs/ProxyMedia_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "138b1344b6f1f1d59ac371adf18282aa877168b1",
-      "bytes": 3044,
-      "sha256": "bd3be24810e8f2e4466f97e7828c480d73d830825dbde3e0ed0c4c8fd744f523"
+      "git_oid": "a2f808481c9b58c846617ac9c8334783541aaef8",
+      "bytes": 3073,
+      "sha256": "972045b9ae9d749e880600fbaeb9f89ceb4b4668cbecd18e16f4cf41a854b0e2"
     },
     {
       "path": "Clash/mrs/ProxyMedia_ip.mrs",
@@ -4283,9 +4283,9 @@
       "path": "Clash/mrs/SoundCloud_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "92ac8fb48a03b8edbcc3c34a85c649e09e3596f9",
-      "bytes": 92,
-      "sha256": "450670baab4c61cc995744d4f43009b6fdf108be924af7304a5708741e208dcb"
+      "git_oid": "6e95e196fbc6b084166595dd8baefbc0eeb5558b",
+      "bytes": 107,
+      "sha256": "f9c590cb5d2d7c5e6647648ad6f9f0bbac6a332499312cc652af5af018ec8241"
     },
     {
       "path": "Clash/mrs/Spark_domain.mrs",
@@ -4307,9 +4307,9 @@
       "path": "Clash/mrs/SteamCN_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "2d698c9a49c3b0cb10cee94ed6fab3dd4c041e6d",
-      "bytes": 279,
-      "sha256": "5ec9f91ee32dbd1e3a47489763a678f1ae7b0c58699a10c728f95d6f0da85854"
+      "git_oid": "542991889cf55c784d8cc7008af1309244d51aa2",
+      "bytes": 300,
+      "sha256": "627c5c385f1066eb2a5117748622135fe01be8c2e90e3fb033f9f5b75c3801e1"
     },
     {
       "path": "Clash/mrs/SteamRegionCheck_domain.mrs",
@@ -4323,9 +4323,9 @@
       "path": "Clash/mrs/Steam_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "1ec676a92b8c482c8ef7881bab32902273234167",
-      "bytes": 302,
-      "sha256": "4686c0182500b376f7905510792c2d5bf9e40c5e8f5f9a4ab48cd534933485cd"
+      "git_oid": "53590b3823570d51d7a35a780b8da15fd2ff1590",
+      "bytes": 291,
+      "sha256": "1d84fee425b59af0f4bcaa697833822222595bf0a3f76ec1319c7935e094a5d5"
     },
     {
       "path": "Clash/mrs/Stripe_domain.mrs",
@@ -4411,9 +4411,9 @@
       "path": "Clash/mrs/Tencent_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "2b255d2bd5be775fb188816fa2c75c9fae07a99f",
-      "bytes": 222,
-      "sha256": "23254c06f5649be2bdc72624223b104f68e2b93671fba1a355d0a84b920e1174"
+      "git_oid": "d1837503e3cc287e8158bf153347c06fe7450528",
+      "bytes": 238,
+      "sha256": "8116b4c4bb46f53dfd8c21f5c5a825b82c853a7d1538e97fe911c553fdd98f02"
     },
     {
       "path": "Clash/mrs/TeraBox_domain.mrs",
