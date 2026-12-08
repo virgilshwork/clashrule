@@ -28,6 +28,11 @@ DOMAIN,guzzoni.smoot.apple.com
 DOMAIN,notebooklm.google.com
 DOMAIN,sydney.bing.com
 DOMAIN,waa-pa.clients6.google.com
+DOMAIN,accounts.google.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,ogads-pa.clients6.google.com
+DOMAIN,ogs.google.com
 
 # ===== DOMAIN-SUFFIX =====
 DOMAIN-SUFFIX,ai.com
@@ -88,3 +93,5 @@ DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,zed.dev
+DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,lh3.googleusercontent.com
