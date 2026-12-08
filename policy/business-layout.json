@@ -11,7 +11,7 @@
   },
   "businesses": {
     "direct": {"priority": 10, "role": "direct"},
-    "openai_anthropic": {"priority": 30, "role": "general_exit"},
+    "openai_anthropic": {"priority": 30, "role": "core_exit"},
     "google_play": {"priority": 40, "role": "hk_exit"},
     "mytvsuper": {"priority": 50, "role": "hk_exit"},
     "viutv": {"priority": 60, "role": "hk_exit"},
@@ -78,6 +78,7 @@
     "Clash/Ruleset/Pixiv.list": "pixiv"
   },
   "rule_overrides": {
+    "DOMAIN-SUFFIX,challenges.cloudflare.com": "openai_anthropic",
     "DOMAIN,api.github.com": "github_web_api",
     "DOMAIN,api.githubcopilot.com": "ai_other",
     "DOMAIN-SUFFIX,githubcopilot.com": "ai_other",
