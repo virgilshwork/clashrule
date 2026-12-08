@@ -1,6 +1,6 @@
 {
   "managed_by": "clashrule-reference-publisher-v1",
-  "publication_id": "141f3e996f6619aa350dfe4d713cfad762f1cd082768a7fd3cfd9af2bb60961a",
+  "publication_id": "74ecaa5e9b20d6756e99484c638c1e4636facc8c624f1f105653989599769743",
   "ready_for_production": false,
   "ordered_fragments": [
     {
@@ -114,8 +114,8 @@
     {
       "path": "rules/ordered/00019-ai_other.list",
       "business": "ai_other",
-      "rules": 4,
-      "sha256": "43ce44fbf6db024a32c9857733d2770ef51cf081c0337d3c4ac0cecacc2a1d24"
+      "rules": 7,
+      "sha256": "e01428dad40ed1cfa94c432b48fb232ab034656c69cfdc3eb3fbce8d8ac392b9"
     },
     {
       "path": "rules/ordered/00020-apple_store.list",
@@ -132,8 +132,8 @@
     {
       "path": "rules/ordered/00022-general_overseas.list",
       "business": "general_overseas",
-      "rules": 3,
-      "sha256": "0e568b8235131971584180d97c27f6a15c0e87a500ad5e606adb3726fd7428ed"
+      "rules": 1,
+      "sha256": "ca404be47c9395818bdaf56e59f6e0832d88d627ae96a96cd414ffafffbe0a66"
     },
     {
       "path": "rules/ordered/00023-block.list",
@@ -252,8 +252,8 @@
     {
       "path": "rules/ordered/00042-ai_other.list",
       "business": "ai_other",
-      "rules": 17,
-      "sha256": "0cfc3a674c1bb0b34ee95f58189a97fd7ceb3cc7e3163dcc26ed6276fc6bf4d9"
+      "rules": 19,
+      "sha256": "8f6ce2903e20df2f308a73f4a033fcb47931bf04373321d523a85e9b67135b87"
     },
     {
       "path": "rules/ordered/00043-apple_store.list",
@@ -342,8 +342,8 @@
     {
       "path": "rules/ordered/00057-ai_other.list",
       "business": "ai_other",
-      "rules": 12,
-      "sha256": "b3d739dd0f8eab7fb49ffb72a78bdc831d29b1b6903f33babd7f0ee5bc63c962"
+      "rules": 14,
+      "sha256": "bbee3cf170b7c8595f602c4061e50efd3d4a1fbe105aebc36c049dc66a075661"
     },
     {
       "path": "rules/ordered/00058-cloud_sync.list",
@@ -794,12 +794,12 @@
     {
       "path": "business-plan.json",
       "bytes": 6602,
-      "sha256": "b82ff7c04ef6e30dbef386b93a5ab6584c6fed8798272cd31a021e9c38352207"
+      "sha256": "5346c08472f4fd0f66433301aed31f75d8fc84c76d75ea7969cebac26cc1b378"
     },
     {
       "path": "ini-validation.json",
       "bytes": 1658,
-      "sha256": "9428b468f504c3f8b42b676cb86c0dab748ba0a6b799bc8b993cba2d45b997f9"
+      "sha256": "1864f80a8709d207b80d50513422662632ee842320334f45557315c33b7787ef"
     },
     {
       "path": "rules/abematv.list",
@@ -813,8 +813,8 @@
     },
     {
       "path": "rules/ai_other.list",
-      "bytes": 1921,
-      "sha256": "295d3bfd01f867ebc6b41500a7fc6caad87364d28d5d8cd1c8f8b3549e5d81a0"
+      "bytes": 2158,
+      "sha256": "25d1599641a15933a491cfae0a58746085bc74d974d0190e272a6d953b902b2d"
     },
     {
       "path": "rules/apple_store.list",
@@ -858,8 +858,8 @@
     },
     {
       "path": "rules/general_overseas.list",
-      "bytes": 192716,
-      "sha256": "45ebdf08895e7a5a0b5ede99d65c63cd816e75afd79741e308e746714ca57fbc"
+      "bytes": 192637,
+      "sha256": "238b68a5b7998d0674161fe17826ff318712dbfc34ff5351cf69350576f087a4"
     },
     {
       "path": "rules/github_bulk.list",
@@ -1013,8 +1013,8 @@
     },
     {
       "path": "rules/ordered/00019-ai_other.list",
-      "bytes": 190,
-      "sha256": "43ce44fbf6db024a32c9857733d2770ef51cf081c0337d3c4ac0cecacc2a1d24"
+      "bytes": 305,
+      "sha256": "e01428dad40ed1cfa94c432b48fb232ab034656c69cfdc3eb3fbce8d8ac392b9"
     },
     {
       "path": "rules/ordered/00020-apple_store.list",
@@ -1028,8 +1028,8 @@
     },
     {
       "path": "rules/ordered/00022-general_overseas.list",
-      "bytes": 171,
-      "sha256": "0e568b8235131971584180d97c27f6a15c0e87a500ad5e606adb3726fd7428ed"
+      "bytes": 92,
+      "sha256": "ca404be47c9395818bdaf56e59f6e0832d88d627ae96a96cd414ffafffbe0a66"
     },
     {
       "path": "rules/ordered/00023-block.list",
@@ -1128,8 +1128,8 @@
     },
     {
       "path": "rules/ordered/00042-ai_other.list",
-      "bytes": 532,
-      "sha256": "0cfc3a674c1bb0b34ee95f58189a97fd7ceb3cc7e3163dcc26ed6276fc6bf4d9"
+      "bytes": 581,
+      "sha256": "8f6ce2903e20df2f308a73f4a033fcb47931bf04373321d523a85e9b67135b87"
     },
     {
       "path": "rules/ordered/00043-apple_store.list",
@@ -1203,8 +1203,8 @@
     },
     {
       "path": "rules/ordered/00057-ai_other.list",
-      "bytes": 496,
-      "sha256": "b3d739dd0f8eab7fb49ffb72a78bdc831d29b1b6903f33babd7f0ee5bc63c962"
+      "bytes": 569,
+      "sha256": "bbee3cf170b7c8595f602c4061e50efd3d4a1fbe105aebc36c049dc66a075661"
     },
     {
       "path": "rules/ordered/00058-cloud_sync.list",
@@ -1619,7 +1619,7 @@
     {
       "path": "virgil-candidate.ini",
       "bytes": 32184,
-      "sha256": "75bd122a9619becbaf8500d7cf1951c1b9d33a471fff4d35d61ac73e0f9de36f"
+      "sha256": "376b63a8e9cc447afcdad58b463e0bd2b27f7b21a44778b78990d9176904f33c"
     }
   ]
 }
