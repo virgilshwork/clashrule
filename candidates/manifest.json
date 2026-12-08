@@ -1,6 +1,6 @@
 {
   "managed_by": "clashrule-reference-publisher-v1",
-  "publication_id": "74ecaa5e9b20d6756e99484c638c1e4636facc8c624f1f105653989599769743",
+  "publication_id": "3dabc03c89d84efc4434e34ea1ae4d28834c8213bdd119d08655254b1b15dae8",
   "ready_for_production": false,
   "ordered_fragments": [
     {
@@ -288,8 +288,8 @@
     {
       "path": "rules/ordered/00048-openai_anthropic.list",
       "business": "openai_anthropic",
-      "rules": 12,
-      "sha256": "21fe240b65c911b28658ae8c139886b81252787a71187e40b9308aa1e3ddf151"
+      "rules": 13,
+      "sha256": "f73f293eba15ca6fd96cbd6d2b6cf7bfb0db6271ad09ad4d15290a07962b766a"
     },
     {
       "path": "rules/ordered/00049-google_play.list",
@@ -372,8 +372,8 @@
     {
       "path": "rules/ordered/00062-shared_services.list",
       "business": "shared_services",
-      "rules": 5,
-      "sha256": "e15f4620ac4047ba8889231e9dffbd0586ce9af7add3ab65f2f0de3b5c0f4ee1"
+      "rules": 4,
+      "sha256": "919a9e4ff37d9dad4622cadee7234e02e80627a41f4f23bc2f7e909326f485ec"
     },
     {
       "path": "rules/ordered/00063-general_overseas.list",
@@ -793,13 +793,13 @@
   "files": [
     {
       "path": "business-plan.json",
-      "bytes": 6602,
-      "sha256": "5346c08472f4fd0f66433301aed31f75d8fc84c76d75ea7969cebac26cc1b378"
+      "bytes": 6599,
+      "sha256": "6582b197c7edff07224f79e8df9dd7a487e3559a5b88d3f174eebeb21e26fec1"
     },
     {
       "path": "ini-validation.json",
       "bytes": 1658,
-      "sha256": "1864f80a8709d207b80d50513422662632ee842320334f45557315c33b7787ef"
+      "sha256": "01de669e3eff0f251409765e8a51c18a32ccd5126db4615cf6ec399c937d6e64"
     },
     {
       "path": "rules/abematv.list",
@@ -918,8 +918,8 @@
     },
     {
       "path": "rules/openai_anthropic.list",
-      "bytes": 1043,
-      "sha256": "9ec517d24ee5714bd7640a9c5ca3fe42eae16727f2ef3e474961f8ef6c688f6f"
+      "bytes": 1083,
+      "sha256": "69c1a9e14e3c0d3233bc47c439caf5819f519a18e8f4eddbf2b1bc987d59345c"
     },
     {
       "path": "rules/ordered/00001-openai_anthropic.list",
@@ -1158,8 +1158,8 @@
     },
     {
       "path": "rules/ordered/00048-openai_anthropic.list",
-      "bytes": 442,
-      "sha256": "21fe240b65c911b28658ae8c139886b81252787a71187e40b9308aa1e3ddf151"
+      "bytes": 482,
+      "sha256": "f73f293eba15ca6fd96cbd6d2b6cf7bfb0db6271ad09ad4d15290a07962b766a"
     },
     {
       "path": "rules/ordered/00049-google_play.list",
@@ -1228,8 +1228,8 @@
     },
     {
       "path": "rules/ordered/00062-shared_services.list",
-      "bytes": 232,
-      "sha256": "e15f4620ac4047ba8889231e9dffbd0586ce9af7add3ab65f2f0de3b5c0f4ee1"
+      "bytes": 192,
+      "sha256": "919a9e4ff37d9dad4622cadee7234e02e80627a41f4f23bc2f7e909326f485ec"
     },
     {
       "path": "rules/ordered/00063-general_overseas.list",
@@ -1588,8 +1588,8 @@
     },
     {
       "path": "rules/shared_services.list",
-      "bytes": 521,
-      "sha256": "447ca9c41611800060ed28f7ba9ea25fb497b2f0c8814b49d3688bd9d06d613e"
+      "bytes": 481,
+      "sha256": "5f75bb03cd7ee7046c9668c6a0207feda8b7d863a39fecf6c09d117553133918"
     },
     {
       "path": "rules/spotify.list",
@@ -1619,7 +1619,7 @@
     {
       "path": "virgil-candidate.ini",
       "bytes": 32184,
-      "sha256": "376b63a8e9cc447afcdad58b463e0bd2b27f7b21a44778b78990d9176904f33c"
+      "sha256": "787bd01b5d2ae028456fa40d5a2e28c3a2f6e6d61fbac93387fa3a508aa9ed59"
     }
   ]
 }
