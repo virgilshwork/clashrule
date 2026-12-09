@@ -33,6 +33,9 @@ DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,ogads-pa.clients6.google.com
 DOMAIN,ogs.google.com
+DOMAIN,myaccount.google.com
+DOMAIN,one.google.com
+DOMAIN,payments.google.com
 
 # ===== DOMAIN-SUFFIX =====
 DOMAIN-SUFFIX,ai.com
