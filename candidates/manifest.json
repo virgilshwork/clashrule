@@ -1,6 +1,6 @@
 {
   "managed_by": "clashrule-reference-publisher-v1",
-  "publication_id": "3dabc03c89d84efc4434e34ea1ae4d28834c8213bdd119d08655254b1b15dae8",
+  "publication_id": "10d3d1dba697124779a1ec7965bcfd564cd8ec87c602999798f20f5b371903aa",
   "ready_for_production": false,
   "ordered_fragments": [
     {
@@ -252,8 +252,8 @@
     {
       "path": "rules/ordered/00042-ai_other.list",
       "business": "ai_other",
-      "rules": 19,
-      "sha256": "8f6ce2903e20df2f308a73f4a033fcb47931bf04373321d523a85e9b67135b87"
+      "rules": 22,
+      "sha256": "b78ed945d9c4f5ec79573f5175504c26fae5275cfcc672716f3c3b25cb640900"
     },
     {
       "path": "rules/ordered/00043-apple_store.list",
@@ -794,12 +794,12 @@
     {
       "path": "business-plan.json",
       "bytes": 6599,
-      "sha256": "6582b197c7edff07224f79e8df9dd7a487e3559a5b88d3f174eebeb21e26fec1"
+      "sha256": "3d4a9a7a13fc3586f1eb731c5a07eaa7b84847e196528a4d6e3bb69842051f1b"
     },
     {
       "path": "ini-validation.json",
       "bytes": 1658,
-      "sha256": "01de669e3eff0f251409765e8a51c18a32ccd5126db4615cf6ec399c937d6e64"
+      "sha256": "376cb5e2621e211cfbca1e9d62181f7d602c9a27d8d679360e57637740df482b"
     },
     {
       "path": "rules/abematv.list",
@@ -813,8 +813,8 @@
     },
     {
       "path": "rules/ai_other.list",
-      "bytes": 2158,
-      "sha256": "25d1599641a15933a491cfae0a58746085bc74d974d0190e272a6d953b902b2d"
+      "bytes": 2235,
+      "sha256": "4819b2088f92b3a94f97ccaf474fd03d3295186e0b748174338abff1b2459102"
     },
     {
       "path": "rules/apple_store.list",
@@ -1128,8 +1128,8 @@
     },
     {
       "path": "rules/ordered/00042-ai_other.list",
-      "bytes": 581,
-      "sha256": "8f6ce2903e20df2f308a73f4a033fcb47931bf04373321d523a85e9b67135b87"
+      "bytes": 658,
+      "sha256": "b78ed945d9c4f5ec79573f5175504c26fae5275cfcc672716f3c3b25cb640900"
     },
     {
       "path": "rules/ordered/00043-apple_store.list",
@@ -1619,7 +1619,7 @@
     {
       "path": "virgil-candidate.ini",
       "bytes": 32184,
-      "sha256": "787bd01b5d2ae028456fa40d5a2e28c3a2f6e6d61fbac93387fa3a508aa9ed59"
+      "sha256": "d2ec90a2dfb55bc29ab5e2e08d89e798503f933daea678567cb357d646ac508e"
     }
   ]
 }
