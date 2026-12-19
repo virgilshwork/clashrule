@@ -1,6 +1,6 @@
 {
   "managed_by": "clashrule-reference-publisher-v1",
-  "publication_id": "cbec48e0a2c91784adc2d57345bd200bdb2bf4b5ef5a21dcfdfa31679388f00b",
+  "publication_id": "cb8fdccb58cbbb59d8ed9aac041f7086b9314e157f4276b520c0a247e27e7851",
   "ready_for_production": false,
   "ordered_fragments": [
     {
@@ -799,7 +799,7 @@
     {
       "path": "ini-validation.json",
       "bytes": 1658,
-      "sha256": "88c295657845cc7826a55b4abd3dc091767352ee476c40a894277b858b7de699"
+      "sha256": "f63ac5a406737be5e16351232e04ab50140c5fe44ca1b99d49f017237f57bf4f"
     },
     {
       "path": "rules/abematv.list",
@@ -1619,7 +1619,7 @@
     {
       "path": "virgil-candidate.ini",
       "bytes": 32184,
-      "sha256": "0bc7b16d23e1068d404dfb2199c487ca0b6085843836e0c020b4a30e4acdd0b9"
+      "sha256": "f9c3559e673eaeee7715e0f40e0dbf0a572b6515980a98764897acb8d49da62b"
     }
   ]
 }
