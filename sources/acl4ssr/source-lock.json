@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "repository": "https://github.com/ACL4SSR/ACL4SSR.git",
-  "commit": "5ff7653a9d5e55a5fce775387d4b647812b69e2d",
+  "commit": "c694e7b496ca51997f465469b294d3894a777283",
   "source_path": "/",
   "snapshot_subdir": "upstream",
   "file_count": 586,
-  "total_bytes": 15338451,
+  "total_bytes": 15338492,
   "files": [
     {
       "path": ".github/workflows/update.yml",
@@ -51,9 +51,9 @@
       "path": "Acl/fullgfwlist.acl",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "89467b350ec907ec586bd9aa38df5a629d16fb18",
-      "bytes": 91009,
-      "sha256": "a6addfd1959e0c774065ad057e0f5d43a2237e9eb0b9f03f360d18329f9c5e71"
+      "git_oid": "39cab82e518e244df1838e5ed107a5f766c92b73",
+      "bytes": 91025,
+      "sha256": "55d9bd7ddac8dd691f35bd832bedb27d3f05411b8286cc23c19949537d57a861"
     },
     {
       "path": "Acl/gfwlist-banAD.acl",
@@ -371,9 +371,9 @@
       "path": "Clash/Providers/ProxyGFWlist.yaml",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "ae9d2c3d7fa0e79b4dee471fafa53ac7c66e64bf",
-      "bytes": 139163,
-      "sha256": "4fc4c565a97d96e1b7569615a1e1c2693555a92233548d63d7d87194b2be9da8"
+      "git_oid": "6a37a53059781795664577c1e13c030985108c1f",
+      "bytes": 139190,
+      "sha256": "6a85168b4ef35deb6e3b5a1bec5fb44c38b5eec99c12d8bdfa20cc323e161969"
     },
     {
       "path": "Clash/Providers/ProxyLite.yaml",
@@ -2379,9 +2379,9 @@
       "path": "Clash/Ruleset/ProxyGFWlist.list",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "652b8657601a7636c1f4cf54a09ed51d191d64f8",
-      "bytes": 121494,
-      "sha256": "6d789a836693f4d941067ce0f92d9059a13c0c01516a17e91545e7f96bfebc58"
+      "git_oid": "eaab4b510b9d8f52a0b6c11f2283e5a07bcbe76a",
+      "bytes": 121517,
+      "sha256": "5cf576019d20be51c08b39a853a8ca5bf4250746f513a66e60e68753d48fef18"
     },
     {
       "path": "Clash/Ruleset/PublicDirectCDN.list",
@@ -4179,9 +4179,9 @@
       "path": "Clash/mrs/ProxyGFWlist_domain.mrs",
       "mode": "100644",
       "type": "blob",
-      "git_oid": "b3d17259009d99c855235416ed66097a25a081f2",
-      "bytes": 34782,
-      "sha256": "de7eed742cf2f200348c87db890f07a285410a1b9bfb2131def627a34e87b194"
+      "git_oid": "07816af47be2651ee5c467e47f4717c74e0ee38b",
+      "bytes": 34757,
+      "sha256": "dbda66508903fc9f616371d650b656bb0582b6573f0acf61b6b9c5619669eefd"
     },
     {
       "path": "Clash/mrs/ProxyLite_domain.mrs",
